@@ -1,0 +1,73 @@
+/* General page styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main container */
+.App {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Title */
+.App h1 {
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.App h1::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #3498db;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Instructor grid layout */
+.instructor-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Individual instructor cards */
+.instructor-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.instructor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Instructor name */
+.instructor-card h3 {
+  margin: 0;
+  color: #34495e;
+  font-size: 1.3rem;
+}
+
+/* Instructor details */
+.instructor-card p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.instructor-card strong {
+  color: #3498db;
+}
